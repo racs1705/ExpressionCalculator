@@ -1,0 +1,12 @@
+@baseUrl = https://localhost:7001
+
+### Evaluate an expression
+POST {{baseUrl}}/api/ExpressionCalculator/evaluate
+Content-Type: application/json
+
+{
+  "expression": "3+4*6-12"
+}
+
+### Find expressions by result
+GET {{baseUrl}}/api/ExpressionCalculator/find/15
